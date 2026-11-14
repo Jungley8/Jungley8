@@ -46,9 +46,9 @@ Every contribution directly improves the tools you rely on.
 
 ### Blog posts
 <!-- BLOG-POST-LIST:START -->
+- [单元测试全绿，客户端却打不开：订阅转换器的两个 P0](https://www.jungley.net/blog/2026-11-14-unit-tests-green-client-rejects-config/)
 - [Exodrive](https://www.jungley.net/work/exodrive/)
 - [Magpie 把 X 评论直接喂给 Agent-Loop：一人维护 3 万星项目的实战与暗坑](https://www.jungley.net/blog/2026-11-13-magpie-x-feedback-agent-loop-analysis/)
-- [解析朝鲜黑客与币圈大案：国家级黑客组织为何能横扫加密资产](https://www.jungley.net/blog/2026-11-04-why-north-korean-hackers-dominate-crypto-heists/)
 <!-- BLOG-POST-LIST:END -->
 
 ---
