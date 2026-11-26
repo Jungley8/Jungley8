@@ -46,9 +46,9 @@ Every contribution directly improves the tools you rely on.
 
 ### Blog posts
 <!-- BLOG-POST-LIST:START -->
+- [AI 生成的代码为什么一上线就崩：一个一人公司的真实体会](https://www.jungley.net/blog/2026-11-26-ai-vibe-coding-one-shot-engineering-cost/)
 - [单元测试全绿，客户端却打不开：订阅转换器的两个 P0](https://www.jungley.net/blog/2026-11-14-unit-tests-green-client-rejects-config/)
 - [Exodrive](https://www.jungley.net/work/exodrive/)
-- [Magpie 把 X 评论直接喂给 Agent-Loop：一人维护 3 万星项目的实战与暗坑](https://www.jungley.net/blog/2026-11-13-magpie-x-feedback-agent-loop-analysis/)
 <!-- BLOG-POST-LIST:END -->
 
 ---
